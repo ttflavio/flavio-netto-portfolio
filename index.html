@@ -4,8 +4,8 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ONE System · Everything in one place.</title>
-<meta name="description" content="ONE System builds, with you, the one system your business runs on: everything in one place, in the palm of your hand.">
+<title>Flávio Netto · Developer & creative technologist</title>
+<meta name="description" content="Flávio Netto, full stack developer from João Pessoa, Brazil. I build the one system your business runs on: everything in one place, in the palm of your hand.">
 <style>
 @font-face{font-family:"Inter Tight";src:url("assets/fonts/InterTight[wght].ttf") format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Cormorant";src:url("assets/fonts/CormorantGaramond[wght].ttf") format("truetype");font-weight:300 700;font-display:swap}
@@ -51,6 +51,7 @@ html[data-lang="pt"] .en{display:none!important}
 .tz b{display:block;font-weight:500;color:var(--grey);font-size:10px}
 .nb{font-size:12px;font-weight:600;letter-spacing:.04em;padding:9px 14px;border-radius:99px;background:#fff;border:1px solid var(--line)}
 .nb:hover{background:var(--ink);color:#fff}
+@media(max-width:1240px){.tz{display:none}}
 @media(max-width:980px){.links,.tz{display:none}}
 
 /* hero */
@@ -353,6 +354,35 @@ textarea:focus{border-color:var(--claro)}
 .desk img{display:block;width:100%;height:auto}
 .desk figcaption{display:grid;grid-template-columns:34px 1fr;margin-top:16px;font-size:14.5px;color:#c3c8ce;max-width:70ch}
 .desk figcaption small{font-size:11.5px;color:var(--claro);padding-top:3px}
+/* ===== personal: name wordmark, tech, resume ===== */
+.giant.name{font-size:clamp(56px,14.2vw,262px)}
+.wk .tech{margin-top:22px;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:14px 18px 16px;background:rgba(255,255,255,.03)}
+.wk .tech h6{font-size:11.5px;font-weight:500;color:var(--claro);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.wk .tech p{font-size:13.5px;color:#c3c8ce;padding:8px 0;border-top:1px solid rgba(255,255,255,.07);max-width:none}
+.wk .tech h6+p{border-top:0}
+.wk .tech .st{font-family:var(--mono);font-size:11.5px;color:#9aa1aa;margin-top:8px;line-height:1.7}
+.cv{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;margin-top:46px;align-items:start}
+.cv .box{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,3.2vw,44px)}
+.cv h3{font-size:12.5px;color:var(--grey);font-weight:500;margin-bottom:6px}
+.job{display:grid;grid-template-columns:128px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.job .when{font-size:12.5px;color:var(--blue);padding-top:5px;font-variant-numeric:tabular-nums}
+.job h4{font-weight:500;font-size:19px;letter-spacing:-.025em;line-height:1.25}
+.job .org{font-size:13.5px;color:var(--grey);margin:3px 0 7px}
+.job p{font-size:14.5px;color:#4c5259}
+.cv .box:last-child .job{grid-template-columns:1fr;gap:4px}
+.langs{display:flex;flex-direction:column}
+.langs>span{display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.langs b{font-weight:400;color:var(--grey);font-size:13.5px}
+.stackg{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stackg>*{border:1px solid var(--line);border-radius:24px;padding:22px;background:rgba(255,255,255,.45);backdrop-filter:blur(12px)}
+.stackg h5{font-size:12px;color:var(--blue);font-weight:500;margin-bottom:10px}
+.stackg>div>div+div{margin-top:18px}
+.stackg ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.stackg li{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:5px 11px;background:#fff}
+.stackg .note{display:flex;align-items:flex-end;font-size:15px;font-weight:500;background:var(--ink);color:#fff;border-color:transparent;transition:transform .4s var(--ease)}
+.stackg .note:hover{transform:translateY(-4px)}
+@media(max-width:900px){.cv{grid-template-columns:1fr}.stackg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.stackg{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}}
 /* ===== services showcase ===== */
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:46px}
 .sv{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,3.4vw,46px);display:flex;flex-direction:column;position:relative;overflow:hidden}
@@ -397,12 +427,13 @@ textarea:focus{border-color:var(--claro)}
 <body>
 
 <nav class="nav" id="nav">
-  <a href="#top" class="logo">ONE<i>System</i></a>
+  <a href="#top" class="logo">Flávio<i>Netto</i></a>
   <div class="links" id="links">
     <a href="#top" class="on"><span class="en">Home</span><span class="pt">Início</span></a>
-    <a href="#about"><span class="en">Studio</span><span class="pt">Estúdio</span></a>
-    <a href="#concept"><span class="en">Concept</span><span class="pt">Conceito</span></a>
+    <a href="#about"><span class="en">About</span><span class="pt">Sobre</span></a>
+    <a href="#concept"><span class="en">Method</span><span class="pt">Método</span></a>
     <a href="#work"><span class="en">Work</span><span class="pt">Trabalhos</span></a>
+    <a href="#resume"><span class="en">Resume</span><span class="pt">Currículo</span></a>
     <a href="#services"><span class="en">Services</span><span class="pt">Serviços</span></a>
     <a href="#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
   </div>
@@ -414,20 +445,20 @@ textarea:focus{border-color:var(--claro)}
 </nav>
 
 <header class="hero" id="top">
-  <div class="giant" aria-hidden="true">ONE SYSTEM</div>
+  <div class="giant name" aria-hidden="true">FLÁVIO NETTO</div>
   <canvas id="fx" aria-hidden="true"></canvas>
 
   <div class="copy">
-    <p class="kick"><span class="en">Independent creative technology studio</span><span class="pt">Estúdio independente de tecnologia criativa</span></p>
+    <p class="kick"><span class="en">Full stack developer · AI for business · creative direction</span><span class="pt">Desenvolvedor full stack · IA para negócios · direção criativa</span></p>
     <h1>
       <span class="ln"><span class="en">Your whole business.</span><span class="pt">Tudo da sua empresa.</span></span>
       <span class="ln"><span class="en">One system.</span><span class="pt">Um sistema só.</span></span>
-      <span class="ln"><span class="fade"><span class="en">In your hand.</span><span class="pt">Na palma da mão.</span></span></span>
+      <span class="ln"><span class="fade"><span class="en">Built with you.</span><span class="pt">Feito com você.</span></span></span>
     </h1>
-    <p class="lede"><span class="en">The spreadsheet, the WhatsApp group, the paper schedule, the notebook. We build it with you, as one system made for your business.</span><span class="pt">A planilha, o grupo de WhatsApp, a agenda de papel, o caderno. A gente constrói com você um sistema só, feito para o seu negócio.</span></p>
+    <p class="lede"><span class="en">I'm Flávio, a developer from João Pessoa. I turn the spreadsheet, the WhatsApp group and the paper schedule into one system, made for your business and in your hand.</span><span class="pt">Sou o Flávio, desenvolvedor em João Pessoa. Transformo a planilha, o grupo de WhatsApp e a agenda de papel num sistema só, feito para o seu negócio e na palma da sua mão.</span></p>
     <div class="cta">
-      <a href="#contact" class="pill black"><span class="en">Build mine</span><span class="pt">Criar o meu</span> <span class="arr">→</span></a>
-      <a href="#work" class="pill glass"><span class="en">See systems</span><span class="pt">Ver sistemas</span></a>
+      <a href="#work" class="pill black"><span class="en">See my work</span><span class="pt">Ver trabalhos</span> <span class="arr">→</span></a>
+      <a href="#resume" class="pill glass"><span class="en">Resume</span><span class="pt">Currículo</span></a>
     </div>
   </div>
 
@@ -443,7 +474,7 @@ textarea:focus{border-color:var(--claro)}
 
   <div id="chips" style="opacity:0;transition:opacity .8s"></div>
 
-  <div class="hbar"><span class="dot"><span class="en">Built with you</span><span class="pt">Criado com você</span></span><span class="dot"><span class="en">Built in Brazil</span><span class="pt">Feito no Brasil</span></span><span class="dot"><span class="en">Scroll</span><span class="pt">Role</span></span></div>
+  <div class="hbar"><span class="dot"><span class="en">João Pessoa, Brazil</span><span class="pt">João Pessoa, Brasil</span></span><span class="dot"><span class="en">Developer · designer</span><span class="pt">Dev · designer</span></span><span class="dot"><span class="en">Scroll</span><span class="pt">Role</span></span></div>
 </header>
 
 <main class="wrap">
@@ -452,17 +483,17 @@ textarea:focus{border-color:var(--claro)}
   <div class="about">
     <div class="globe reveal" id="globeBox" data-big>
       <canvas id="globe"></canvas>
-      <span class="l1 eyebrow dot"><span class="en">About the studio</span><span class="pt">Sobre o estúdio</span></span>
-      <span class="l2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg><b><span class="en">From Brazil, for any business</span><span class="pt">Do Brasil, para qualquer negócio</span></b></span>
+      <span class="l1 eyebrow dot"><span class="en">About me</span><span class="pt">Sobre mim</span></span>
+      <span class="l2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg><b><span class="en">From João Pessoa, for anywhere</span><span class="pt">De João Pessoa para qualquer lugar</span></b></span>
     </div>
     <div class="reveal">
       <p class="state" id="state">
-        <span class="en">We build, with you, the one system your business runs on: <span class="g">schedule, customers, sales, team and AI, in one place, on your phone.</span></span>
-        <span class="pt">Construímos, com você, o sistema único em que a sua empresa roda: <span class="g">agenda, clientes, vendas, equipe e IA, num lugar só, no seu celular.</span></span>
+        <span class="en">Full stack developer, graduated in Systems Analysis and Development, now doing an MBA in AI for business. <span class="g">I build and run two systems in production for real clients, from the database to the AI.</span></span>
+        <span class="pt">Desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas e no MBA em IA aplicada a negócios. <span class="g">Construo e mantenho dois sistemas em produção para clientes reais, do banco de dados à IA.</span></span>
       </p>
       <div class="row">
-        <div class="tags"><span class="tag">Software</span><span class="tag"><span class="en">AI</span><span class="pt">IA</span></span><span class="tag"><span class="en">Automation</span><span class="pt">Automação</span></span><span class="tag"><span class="en">Digital products</span><span class="pt">Produtos digitais</span></span><span class="tag"><span class="en">Creative direction</span><span class="pt">Direção criativa</span></span></div>
-        <a href="#together" class="pill line"><span class="en">How we work</span><span class="pt">Como trabalhamos</span> →</a>
+        <div class="tags"><span class="tag">Full stack</span><span class="tag"><span class="en">Applied AI</span><span class="pt">IA aplicada</span></span><span class="tag"><span class="en">Databases</span><span class="pt">Banco de dados</span></span><span class="tag">Design</span><span class="tag"><span class="en">Creative direction</span><span class="pt">Direção criativa</span></span></div>
+        <a href="#resume" class="pill line"><span class="en">See resume</span><span class="pt">Ver currículo</span> →</a>
       </div>
     </div>
   </div>
@@ -477,12 +508,12 @@ textarea:focus{border-color:var(--claro)}
 
 <section class="sec" id="concept" style="padding-top:0">
   <div class="center reveal">
-    <span class="eyebrow dot"><span class="en">The name</span><span class="pt">O nome</span></span>
+    <span class="eyebrow dot"><span class="en">How I work</span><span class="pt">Como eu trabalho</span></span>
     <h2 class="h2" style="margin-top:18px"><span class="en">Not one of many.<br><span class="g">One of one.</span></span><span class="pt">Não é mais um.<br><span class="g">É o único.</span></span></h2>
   </div>
   <div class="acc reveal" id="acc">
     <div class="on"><span class="nn">01 · EN</span><span class="wd">ONE</span><p class="tx"><b><span class="en">One place</span><span class="pt">Um lugar só</span></b><span class="en">Schedule, customers, sales, stock and the team's chat. Everything the business runs on, in one system, on the phone in your pocket.</span><span class="pt">Agenda, clientes, vendas, estoque e a conversa da equipe. Tudo em que a empresa roda, num sistema só, no celular do seu bolso.</span></p></div>
-    <div><span class="nn">02 · PT</span><span class="wd">UM</span><p class="tx"><b><span class="en">One person, start to finish</span><span class="pt">Uma pessoa, do começo ao fim</span></b><span class="en">The one who listens to your problem is the one who designs and builds it. You build it together, and nothing gets lost in between.</span><span class="pt">Quem escuta o seu problema é quem desenha e constrói. Vocês constroem juntos, e nada se perde no caminho.</span></p></div>
+    <div><span class="nn">02 · PT</span><span class="wd">UM</span><p class="tx"><b><span class="en">One person, start to finish</span><span class="pt">Uma pessoa, do começo ao fim</span></b><span class="en">The one who listens to your problem is the one who designs and builds it: me. Nothing gets lost in between.</span><span class="pt">Quem escuta o seu problema é quem desenha e constrói: eu. Nada se perde no caminho.</span></p></div>
     <div><span class="nn">03 · EN</span><span class="wd">UNIQUE</span><p class="tx"><b><span class="en">Made for you, not a template</span><span class="pt">Feito para você, não template</span></b><span class="en">Your words, your steps, your exceptions. The system bends to how your business works, not the other way around.</span><span class="pt">As suas palavras, os seus passos, as suas exceções. O sistema se adapta ao seu negócio, não o contrário.</span></p></div>
     <div><span class="nn">04 · PT</span><span class="wd">ÚNICO</span><p class="tx"><b><span class="en">Your rules, written in the system</span><span class="pt">Suas regras, gravadas no sistema</span></b><span class="en">No double booking, no lost record, no skipped step. The rules live in the data, so they hold even on a bad day.</span><span class="pt">Sem horário duplicado, sem registro perdido, sem etapa pulada. As regras moram nos dados e valem até num dia ruim.</span></p></div>
   </div>
@@ -507,6 +538,11 @@ textarea:focus{border-color:var(--claro)}
           <li><b>03</b><span class="en">A design system in code that builds the clinic's Instagram.</span><span class="pt">Um design system em código que constrói o Instagram da clínica.</span></li>
         </ul>
         <div class="tags"><span><span class="en">Schedule</span><span class="pt">Agenda</span></span><span><span class="en">AI inbox</span><span class="pt">Atendimento com IA</span></span><span><span class="en">Insights</span><span class="pt">Inteligência</span></span></div>
+        <div class="tech"><h6><span class="en">Under the hood</span><span class="pt">Por dentro</span></h6>
+          <p><span class="en">Management system with schedule, medical records, finance and stock. LGPD consent and an access log for records. Runs in Docker on a VPS.</span><span class="pt">Sistema de gestão com agenda, prontuário, financeiro e estoque. Aceite LGPD e registro de acesso aos prontuários. Roda em Docker num VPS.</span></p>
+          <p><span class="en">WhatsApp AI agent with tool use: checks free slots, saves pre-bookings and hands the conversation to the team.</span><span class="pt">Robô de IA no WhatsApp com tool use: consulta horários livres, registra pré-reservas e passa a conversa para a equipe.</span></p>
+          <p><span class="en">Institutional site in React, Vite and Tailwind, pre-rendered for SEO. Design system in React and TypeScript, 46 components across three brands.</span><span class="pt">Site institucional em React, Vite e Tailwind, pré-renderizado para SEO. Design system em React e TypeScript, 46 componentes usados em três marcas.</span></p>
+          <div class="st">Java 21 · Spring Boot 3 · PostgreSQL · Docker · React · TypeScript · Vite · WhatsApp Cloud API</div></div>
       </div>
       <div class="demo">
         <div class="panel">
@@ -555,6 +591,13 @@ textarea:focus{border-color:var(--claro)}
           <li><b>03</b><span class="en">A message from the cleaning team becomes one task per flat.</span><span class="pt">A mensagem da equipe de limpeza vira uma pendência por flat.</span></li>
         </ul>
         <div class="tags"><span><span class="en">Calendar</span><span class="pt">Calendário</span></span><span><span class="en">Channels</span><span class="pt">Canais</span></span><span><span class="en">Finance</span><span class="pt">Financeiro</span></span></div>
+        <div class="tech"><h6><span class="en">Under the hood</span><span class="pt">Por dentro</span></h6>
+          <p><span class="en">In use by a property manager with 6 flats. Multi-tenant, with its own login, roles and permissions.</span><span class="pt">Em uso por uma administradora com 6 flats. Multi-tenant, com login próprio, papéis e permissões.</span></p>
+          <p><span class="en">Overbooking blocked in the database with a PostgreSQL exclusion constraint, tested with 20 simultaneous bookings.</span><span class="pt">Overbooking bloqueado no próprio banco com constraint de exclusão do PostgreSQL, testado com 20 reservas simultâneas.</span></p>
+          <p><span class="en">Airbnb and Booking synced by iCal every 30 minutes, with conflicts explained. Finance per flat and per channel, with a monthly PDF statement for each owner.</span><span class="pt">Airbnb e Booking sincronizados por iCal a cada 30 minutos, com conflitos explicados. Financeiro por flat e por canal, com acerto mensal e extrato em PDF para cada proprietário.</span></p>
+          <p><span class="en">AI that turns free text into tasks per flat, validated by schema (Zod), with human triage when in doubt. Already in use on some of the flats.</span><span class="pt">IA que transforma texto livre em tarefas por flat, validada por schema (Zod), com triagem humana quando há dúvida. Já em uso em parte dos flats.</span></p>
+          <p><span class="en">99 automated tests and CI on GitHub Actions.</span><span class="pt">99 testes automatizados e CI no GitHub Actions.</span></p>
+          <div class="st">Next.js · React · TypeScript · Prisma · PostgreSQL · Tailwind · Vitest · Claude API</div></div>
       </div>
       <div class="demo" style="display:flex;flex-direction:column;gap:14px">
         <div class="panel">
@@ -584,10 +627,40 @@ textarea:focus{border-color:var(--claro)}
 </section>
 
 
+<section class="sec" id="resume" style="padding-top:0">
+  <div class="center reveal">
+    <span class="eyebrow dot"><span class="en">Resume</span><span class="pt">Currículo</span></span>
+    <h2 class="h2" style="margin-top:18px"><span class="en">Code, data,<br>design <span class="g">and people.</span></span><span class="pt">Código, dados,<br>design <span class="g">e gente.</span></span></h2>
+  </div>
+  <div class="cv">
+    <div class="box reveal"><h3><span class="en">Experience</span><span class="pt">Experiência</span></h3>
+      <div class="job"><span class="when"><span class="en">Now</span><span class="pt">Atual</span></span><div><h4><span class="en">Full stack developer</span><span class="pt">Desenvolvedor full stack</span></h4><div class="org">ONE System · <span class="en">independent</span><span class="pt">independente</span></div><p><span class="en">Two systems in production for real clients: Instituto Vivanti (clinic management and WhatsApp AI) and MyFlat (short-term rental management).</span><span class="pt">Dois sistemas em produção para clientes reais: Instituto Vivanti (gestão da clínica e IA no WhatsApp) e MyFlat (gestão de imóveis de temporada).</span></p></div></div>
+      <div class="job"><span class="when"><span class="en">2025 – now</span><span class="pt">2025 – atual</span></span><div><h4><span class="en">Social media, digital marketing & filmmaker</span><span class="pt">Social media, marketing digital e filmmaker</span></h4><div class="org"><span class="en">Freelance</span><span class="pt">Freelancer</span></div><p><span class="en">Social media and content for fashion and aesthetics clients: editorial planning, scripts, carousels, stories and paid-ads pieces. Shooting and editing Reels and videocasts in CapCut and Premiere.</span><span class="pt">Redes sociais e conteúdo para clientes de moda e estética: planejamento editorial, roteiros, carrosséis, stories e peças para tráfego pago. Captação e edição de Reels e videocast no CapCut e no Premiere.</span></p></div></div>
+      <div class="job"><span class="when"><span class="en">2025</span><span class="pt">2025</span></span><div><h4><span class="en">Software development intern</span><span class="pt">Estagiário em desenvolvimento de software</span></h4><div class="org">Escola de Saúde Pública da Paraíba (ESP-PB)</div><p><span class="en">Development support in Python and Java. Screen prototypes in Figma.</span><span class="pt">Apoio ao desenvolvimento com Python e Java. Prototipação de telas no Figma.</span></p></div></div>
+      <div class="job"><span class="when"><span class="en">Jan 2024 – Jan 2026</span><span class="pt">jan/2024 – jan/2026</span></span><div><h4><span class="en">IT technician & technology mediator</span><span class="pt">Técnico de informática e mediador de tecnologia</span></h4><div class="org"><span class="en">City hall · public schools</span><span class="pt">Prefeitura · rede de escolas</span></div><p><span class="en">IT support across the city's schools, and a project teaching programming in a school, with interns from UFPB.</span><span class="pt">Suporte de informática nas escolas da rede e um projeto de ensino de programação numa escola, com estagiários da UFPB.</span></p></div></div>
+    </div>
+    <div class="box reveal"><h3><span class="en">Education</span><span class="pt">Formação</span></h3>
+      <div class="job"><span class="when"><span class="en">Dec 2026 – Jun 2027</span><span class="pt">dez/2026 – jun/2027</span></span><div><h4><span class="en">MBA in AI applied to business</span><span class="pt">MBA em IA aplicada a negócios</span></h4><div class="org">FAAP · online</div><p><span class="en">Expected June 2027.</span><span class="pt">Previsão de conclusão em junho de 2027.</span></p></div></div>
+      <div class="job"><span class="when"><span class="en">Jan 2026</span><span class="pt">jan/2026</span></span><div><h4><span class="en">Systems Analysis and Development</span><span class="pt">Análise e Desenvolvimento de Sistemas</span></h4><div class="org">UniPE · Centro Universitário de João Pessoa</div><p><span class="en">Technologist degree, completed.</span><span class="pt">Tecnólogo, concluído.</span></p></div></div>
+      <h3 style="margin-top:26px"><span class="en">Languages</span><span class="pt">Idiomas</span></h3>
+      <div class="langs"><span><span class="en">Portuguese</span><span class="pt">Português</span><b><span class="en">native</span><span class="pt">nativo</span></b></span><span><span class="en">English</span><span class="pt">Inglês</span><b><span class="en">advanced</span><span class="pt">avançado</span></b></span><span><span class="en">Spanish</span><span class="pt">Espanhol</span><b><span class="en">intermediate</span><span class="pt">intermediário</span></b></span></div>
+    </div>
+  </div>
+  <div class="stackg">
+    <div class="reveal"><div><h5><span class="en">Development</span><span class="pt">Desenvolvimento</span></h5><ul><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Java</li><li>Spring Boot</li><li>Python</li><li>PHP</li><li>HTML/CSS</li></ul></div></div>
+    <div class="reveal"><div><h5><span class="en">Databases</span><span class="pt">Banco de dados</span></h5><ul><li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>Prisma</li></ul></div><div><h5><span class="en">DevOps</span><span class="pt">DevOps</span></h5><ul><li>Docker</li><li>GitHub Actions</li><li>Git/GitHub</li></ul></div></div>
+    <div class="reveal"><div><h5><span class="en">AI & automation</span><span class="pt">IA e automação</span></h5><ul><li>Claude API</li><li>Structured outputs</li><li>Tool use</li><li>Claude Code</li><li>WhatsApp Cloud API</li><li>Webhooks</li></ul></div></div>
+    <div class="reveal"><div><h5><span class="en">Data</span><span class="pt">Dados</span></h5><ul><li>Pandas</li><li>Matplotlib</li><li>Power BI</li></ul></div></div>
+    <div class="reveal"><div><h5><span class="en">Design & content</span><span class="pt">Design e conteúdo</span></h5><ul><li>Figma</li><li>Canva</li><li>CapCut</li><li>Premiere</li><li>Meta Business Suite</li></ul></div></div>
+    <a class="reveal note" href="https://github.com/ttflavio" target="_blank" rel="noopener"><span><span class="en">See the code on GitHub</span><span class="pt">Ver o código no GitHub</span> ↗</span></a>
+  </div>
+</section>
+
 <section class="sec" id="services" style="padding-top:0">
   <div class="center reveal">
-    <span class="eyebrow dot"><span class="en">Services</span><span class="pt">Serviços</span></span>
-    <h2 class="h2" style="margin-top:18px"><span class="en">Two ways to build <span class="g">with ONE.</span></span><span class="pt">Duas formas de construir <span class="g">com a ONE.</span></span></h2>
+    <span class="eyebrow dot"><span class="en">Work with me</span><span class="pt">Trabalhe comigo</span></span>
+    <h2 class="h2" style="margin-top:18px"><span class="en">Two ways to build <span class="g">with me.</span></span><span class="pt">Duas formas de construir <span class="g">comigo.</span></span></h2>
+    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Through <b style="font-weight:500;color:var(--ink)">ONE System</b>, my studio.</span><span class="pt">Pelo <b style="font-weight:500;color:var(--ink)">ONE System</b>, o meu estúdio.</span></p>
   </div>
   <div class="svc">
     <article class="sv dark reveal">
@@ -640,13 +713,13 @@ textarea:focus{border-color:var(--claro)}
       <span class="eyebrow dot"><span class="en">Built with you</span><span class="pt">Criado com você</span></span>
       <h2 class="h2" style="margin:18px 0 30px"><span class="en">Not just code. Not just design. <span class="g">Both.</span></span><span class="pt">Não é só código. Não é só design. <span class="g">São os dois.</span></span></h2>
       <ol class="steps" id="steps">
-        <li class="on"><span class="nn">01</span><h4><span class="en">Listen</span><span class="pt">Escutar</span></h4><p><span class="en">We start from how your business works today: the spreadsheet, the WhatsApp group, the workaround.</span><span class="pt">Começamos por como o seu negócio funciona hoje: a planilha, o grupo de WhatsApp, o jeitinho.</span></p></li>
+        <li class="on"><span class="nn">01</span><h4><span class="en">Listen</span><span class="pt">Escutar</span></h4><p><span class="en">I start from how your business works today: the spreadsheet, the WhatsApp group, the workaround.</span><span class="pt">Começo por como o seu negócio funciona hoje: a planilha, o grupo de WhatsApp, o jeitinho.</span></p></li>
         <li><span class="nn">02</span><h4><span class="en">Model</span><span class="pt">Modelar</span></h4><p><span class="en">Your rules go into the data, so the system can't break them.</span><span class="pt">As suas regras vão para os dados, para o sistema não conseguir quebrá-las.</span></p></li>
         <li><span class="nn">03</span><h4><span class="en">Build together</span><span class="pt">Construir junto</span></h4><p><span class="en">Screens and code side by side, tested with the people who will use them every day.</span><span class="pt">Telas e código lado a lado, testados com quem vai usar todo dia.</span></p></li>
         <li><span class="nn">04</span><h4><span class="en">In your hand</span><span class="pt">Na sua mão</span></h4><p><span class="en">In production, on your phone. Then the next version.</span><span class="pt">Em produção, no seu celular. Depois, a próxima versão.</span></p></li>
       </ol>
       <div class="founder">
-        <div><div class="nm">Flávio Netto</div><div class="rl"><span class="en">Founder · developer & creative director</span><span class="pt">Fundador · desenvolvedor e diretor criativo</span></div></div>
+        <div><div class="nm">Flávio Netto</div><div class="rl"><span class="en">Developer & creative director · ONE System</span><span class="pt">Desenvolvedor e diretor criativo · ONE System</span></div></div>
         <div class="lk"><a class="pill line" href="https://linkedin.com/in/flavio-netto" target="_blank" rel="noopener">LinkedIn ↗</a><a class="pill line" href="https://github.com/ttflavio" target="_blank" rel="noopener">GitHub ↗</a></div>
       </div>
     </div>
@@ -666,14 +739,14 @@ textarea:focus{border-color:var(--claro)}
 
 <footer class="contact" id="contact">
   <span class="eyebrow dot" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#c3c8ce"><span class="en">Contact</span><span class="pt">Contato</span></span>
-  <h2 class="h2" style="margin-top:22px"><span class="en">Got an idea? <span class="g">Let's make it your system.</span></span><span class="pt">Tem uma ideia? <span class="g">Vamos fazer dela o seu sistema.</span></span></h2>
+  <h2 class="h2" style="margin-top:22px"><span class="en">An idea, a project or a team? <span class="g">Let's talk.</span></span><span class="pt">Uma ideia, um projeto ou uma vaga? <span class="g">Vamos conversar.</span></span></h2>
   <div class="cta">
     <a class="pill white" href="mailto:ttflavio@icloud.com" id="mail">ttflavio@icloud.com <span class="arr">⧉</span></a>
     <a class="pill dim" href="https://linkedin.com/in/flavio-netto" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a class="pill dim" href="https://github.com/ttflavio" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
-  <div class="giant" aria-hidden="true">ONE SYSTEM</div>
-  <div class="foot"><span>ONE System · <span class="en">Independent creative technology studio</span><span class="pt">Estúdio independente de tecnologia criativa</span></span><span>One idea. One system. · 2026</span></div>
+  <div class="giant name" aria-hidden="true">FLÁVIO NETTO</div>
+  <div class="foot"><span>Flávio Netto · <span class="en">Developer & creative technologist · João Pessoa, Brazil</span><span class="pt">Desenvolvedor e tecnólogo criativo · João Pessoa, Brasil</span></span><span>ONE System · One idea. One system. · 2026</span></div>
 </footer>
 
 <div class="pal-bg" id="palBg" role="dialog" aria-modal="true" aria-label="Menu"><div class="pal"><input id="palIn" autocomplete="off" spellcheck="false"><ul id="palList"></ul></div></div>
@@ -697,7 +770,7 @@ $('#langBtn').onclick=()=>setLang(L()==='en'?'pt':'en');
 const clock=()=>{ const d=new Date(), f=o=>new Intl.DateTimeFormat(L()==='pt'?'pt-BR':'en-GB',{timeZone:'America/Fortaleza',...o}).format(d);
   $('#clock').textContent=f({hour:'2-digit',minute:'2-digit'})+' · '+f({day:'2-digit',month:'short',year:'numeric'}); };
 setInterval(clock,15000); onLang.push(clock);
-const secs=['top','about','concept','work','services','contact'];
+const secs=['top','about','concept','work','resume','services','contact'];
 addEventListener('scroll',()=>{ $('#nav').classList.toggle('solid',scrollY>30);
   let cur='top'; for(const id of secs){ if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4) cur=id; }
   $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur)); },{passive:true});
@@ -973,8 +1046,8 @@ $$('[data-order]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault()
 async function copyMail(){ try{ await navigator.clipboard.writeText('ttflavio@icloud.com'); toast(t('Email copied','E-mail copiado')); }catch(e){ location.href='mailto:ttflavio@icloud.com'; } }
 $('#mail').addEventListener('click',e=>{ e.preventDefault(); copyMail(); });
 const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
-const cmds=()=>[[t('Home','Início'),go('top')],[t('Studio','Estúdio'),go('about')],['ONE · UM · UNIQUE · ÚNICO',go('concept')],[t('Work','Trabalhos'),go('work')],
-  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
+const cmds=()=>[[t('Home','Início'),go('top')],[t('About','Sobre'),go('about')],['ONE · UM · UNIQUE · ÚNICO',go('concept')],[t('Work','Trabalhos'),go('work')],
+  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
   [t('Copy email','Copiar e-mail'),copyMail],[t('Português','English'),()=>setLang(L()==='en'?'pt':'en')]];
 let sel=0, shown=[]; const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
 function drawPal(){ const q=norm($('#palIn').value); shown=cmds().filter(c=>norm(c[0]).includes(q)); sel=Math.min(sel,Math.max(0,shown.length-1));
