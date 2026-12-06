@@ -55,20 +55,20 @@ html[data-lang="pt"] .en{display:none!important}
 @media(max-width:980px){.links,.tz{display:none}}
 
 /* hero */
-.hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(120% 80% at 62% 45%,#F4F5F7 0%,#E4E7EA 55%,#D9DDE1 100%)}
+.hero{--gfs:clamp(56px,14.2vw,262px);position:relative;min-height:100vh;min-height:100svh;padding:clamp(110px,15vh,160px) 0 calc(var(--gfs)*.62 + 70px);overflow:hidden;background:radial-gradient(120% 80% at 62% 45%,#F4F5F7 0%,#E4E7EA 55%,#D9DDE1 100%)}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:2}
 .giant{position:absolute;left:var(--pad);right:var(--pad);bottom:-0.12em;z-index:1;font-weight:800;font-size:clamp(80px,17.5vw,320px);line-height:.8;letter-spacing:-.07em;text-align:center;white-space:nowrap;
   background:linear-gradient(180deg,rgba(11,13,16,.85) 0%,rgba(11,13,16,.3) 55%,rgba(11,13,16,0) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;pointer-events:none}
-.hero .copy{position:absolute;z-index:3;left:var(--pad);top:clamp(110px,17vh,170px);max-width:min(640px,50vw)}
+.hero .copy{position:relative;z-index:3;margin-left:var(--pad);max-width:min(780px,52vw)}
 .hero .kick{font-size:13px;color:#4c5259;border-left:1px solid #9aa0a8;padding-left:10px;margin-bottom:22px}
-.hero h1{font-weight:650;font-size:clamp(42px,5.4vw,90px);line-height:.94;letter-spacing:-.055em}
+.hero h1{font-weight:650;font-size:clamp(42px,5vw,84px);line-height:.94;letter-spacing:-.055em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
 .hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.1s}.hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
 .hero h1 .fade{background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 25%,rgba(11,13,16,.22) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes up{to{transform:none}}
 @keyframes fade{to{opacity:1}}
-.hero .lede{margin-top:22px;max-width:40ch;color:#41464d;font-size:17px;opacity:0;animation:fade 1s .6s forwards}
+.hero .lede{margin-top:22px;max-width:46ch;color:#41464d;font-size:17px;opacity:0;animation:fade 1s .6s forwards}
 .hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s .8s forwards}
 
 .card{position:absolute;z-index:4;right:var(--pad);top:clamp(100px,16vh,150px);width:300px;padding:8px;border-radius:24px;display:grid;grid-template-columns:104px 1fr;gap:12px;
@@ -101,7 +101,7 @@ html[data-lang="pt"] .en{display:none!important}
 .hbar span{padding:7px 14px;border-radius:99px}
 .hbar span:first-child,.hbar span:last-child{background:rgba(255,255,255,.1)}
 @media(max-width:1100px){.card,.toggle{display:none}}
-@media(max-width:760px){.hero .copy{max-width:none;right:var(--pad);top:92px}.hero .lede{display:none}.hbar span:nth-child(2){display:none}.hero h1{font-size:40px}}
+@media(max-width:760px){.hero{padding-top:92px;padding-bottom:calc(var(--gfs)*.62 + 330px)}.hero .copy{max-width:none;margin-right:var(--pad)}.hero .lede{display:none}.hbar span:nth-child(2){display:none}.hero h1{font-size:40px}}
 
 /* sections */
 .wrap{background:var(--white);border-radius:var(--r) var(--r) 0 0;position:relative;z-index:5;margin-top:-28px}
@@ -355,7 +355,7 @@ textarea:focus{border-color:var(--claro)}
 .desk figcaption{display:grid;grid-template-columns:34px 1fr;margin-top:16px;font-size:14.5px;color:#c3c8ce;max-width:70ch}
 .desk figcaption small{font-size:11.5px;color:var(--claro);padding-top:3px}
 /* ===== personal: name wordmark, tech, resume ===== */
-.giant.name{font-size:clamp(56px,14.2vw,262px)}
+.giant.name{font-size:var(--gfs,clamp(56px,14.2vw,262px))}
 .wk .tech{margin-top:22px;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:14px 18px 16px;background:rgba(255,255,255,.03)}
 .wk .tech h6{font-size:11.5px;font-weight:500;color:var(--claro);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
 .wk .tech p{font-size:13.5px;color:#c3c8ce;padding:8px 0;border-top:1px solid rgba(255,255,255,.07);max-width:none}
@@ -488,8 +488,8 @@ textarea:focus{border-color:var(--claro)}
     </div>
     <div class="reveal">
       <p class="state" id="state">
-        <span class="en">Full stack developer, graduated in Systems Analysis and Development, now doing an MBA in AI for business. <span class="g">I build and run two systems in production for real clients, from the database to the AI.</span></span>
-        <span class="pt">Desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas e no MBA em IA aplicada a negócios. <span class="g">Construo e mantenho dois sistemas em produção para clientes reais, do banco de dados à IA.</span></span>
+        <span class="en">Full stack developer, graduated in Systems Analysis and Development, now doing an MBA in AI for business at FAAP. <span class="g">I build and run two systems in production for real clients, from the database to the AI.</span></span>
+        <span class="pt">Desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas e cursando o MBA em IA aplicada a negócios na FAAP. <span class="g">Construo e mantenho dois sistemas em produção para clientes reais, do banco de dados à IA.</span></span>
       </p>
       <div class="row">
         <div class="tags"><span class="tag">Full stack</span><span class="tag"><span class="en">Applied AI</span><span class="pt">IA aplicada</span></span><span class="tag"><span class="en">Databases</span><span class="pt">Banco de dados</span></span><span class="tag">Design</span><span class="tag"><span class="en">Creative direction</span><span class="pt">Direção criativa</span></span></div>
@@ -640,7 +640,7 @@ textarea:focus{border-color:var(--claro)}
       <div class="job"><span class="when"><span class="en">Jan 2024 – Jan 2026</span><span class="pt">jan/2024 – jan/2026</span></span><div><h4><span class="en">IT technician & technology mediator</span><span class="pt">Técnico de informática e mediador de tecnologia</span></h4><div class="org"><span class="en">City hall · public schools</span><span class="pt">Prefeitura · rede de escolas</span></div><p><span class="en">IT support across the city's schools, and a project teaching programming in a school, with interns from UFPB.</span><span class="pt">Suporte de informática nas escolas da rede e um projeto de ensino de programação numa escola, com estagiários da UFPB.</span></p></div></div>
     </div>
     <div class="box reveal"><h3><span class="en">Education</span><span class="pt">Formação</span></h3>
-      <div class="job"><span class="when"><span class="en">Dec 2026 – Jun 2027</span><span class="pt">dez/2026 – jun/2027</span></span><div><h4><span class="en">MBA in AI applied to business</span><span class="pt">MBA em IA aplicada a negócios</span></h4><div class="org">FAAP · online</div><p><span class="en">Expected June 2027.</span><span class="pt">Previsão de conclusão em junho de 2027.</span></p></div></div>
+      <div class="job"><span class="when"><span class="en">In progress · Dec 2026 – Jun 2027</span><span class="pt">Em curso · dez/2026 – jun/2027</span></span><div><h4><span class="en">MBA in AI applied to business</span><span class="pt">MBA em IA aplicada a negócios</span></h4><div class="org">FAAP · online</div><p><span class="en">In progress, expected to finish in June 2027.</span><span class="pt">Em andamento, com conclusão prevista para junho de 2027.</span></p></div></div>
       <div class="job"><span class="when"><span class="en">Jan 2026</span><span class="pt">jan/2026</span></span><div><h4><span class="en">Systems Analysis and Development</span><span class="pt">Análise e Desenvolvimento de Sistemas</span></h4><div class="org">UniPE · Centro Universitário de João Pessoa</div><p><span class="en">Technologist degree, completed.</span><span class="pt">Tecnólogo, concluído.</span></p></div></div>
       <h3 style="margin-top:26px"><span class="en">Languages</span><span class="pt">Idiomas</span></h3>
       <div class="langs"><span><span class="en">Portuguese</span><span class="pt">Português</span><b><span class="en">native</span><span class="pt">nativo</span></b></span><span><span class="en">English</span><span class="pt">Inglês</span><b><span class="en">advanced</span><span class="pt">avançado</span></b></span><span><span class="en">Spanish</span><span class="pt">Espanhol</span><b><span class="en">intermediate</span><span class="pt">intermediário</span></b></span></div>
@@ -794,8 +794,9 @@ const spotsM=[[.06,.58],[.58,.50],[.10,.80],[.56,.74],[.30,.66],[.64,.86]];
 function layout(){
   const r=hero.getBoundingClientRect(); W=r.width; H=r.height; DPR=Math.min(2,devicePixelRatio||1);
   cv.width=W*DPR; cv.height=H*DPR; cx.setTransform(DPR,0,0,DPR,0,0);
-  const mob=W<760, ph=mob?Math.min(H*.40,360):Math.min(H*.64,620), pw=ph*.49;
-  const pcx=mob?W*.5:(W<1100?W*.75:W*.63), pcy=mob?H*.69:H*.52;
+  const gfs=parseFloat(getComputedStyle(hero).getPropertyValue('--gfs'))||parseFloat(getComputedStyle($('.hero .giant')).fontSize)||200, avail=H-gfs*.5;
+  const mob=W<760, ph=mob?Math.min(H*.40,360):Math.min((avail-90)*.86,620), pw=ph*.49;
+  const pcx=mob?W*.5:(W<1100?W*.75:W*.63), pcy=mob?H*.69:90+(avail-90)/2;
   phone={x:pcx-pw/2,y:pcy-ph/2,w:pw,h:ph,r:pw*.17,mob};
   const n=mob?1200:2200;
   if(P.length!==n) P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,cx:Math.random(),cy:Math.random(),ox:0,oy:0,s:Math.random()<.12?2.2:1.3,k:.035+Math.random()*.05,ph:Math.random()*6.28,a:.3+Math.random()*.55}));
