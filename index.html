@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/fn-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/fn-512.png">
 <link rel="apple-touch-icon" href="assets/icons/fn-180.png">
-<meta name="description" content="Flávio Netto, full stack developer from João Pessoa, Brazil. I build the one system your business runs on: everything in one place, in the palm of your hand.">
+<meta name="description" content="Flávio Netto, full stack developer from João Pessoa, Brazil. Code, data, design and AI: I build what people use, from the database to the screen.">
 <style>
 @font-face{font-family:"Inter Tight";src:url("assets/fonts/InterTight[wght].ttf") format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Cormorant";src:url("assets/fonts/CormorantGaramond[wght].ttf") format("truetype");font-weight:300 700;font-display:swap}
@@ -350,6 +350,22 @@ textarea:focus{border-color:var(--claro)}
 
 /* ===== desktop frame ===== */
 .desk{grid-column:1/-1;margin:0}
+.tour.wide{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.tour.wide .ph{width:100%;border-width:6px;border-radius:18px}
+@media(max-width:760px){.tour.wide{grid-template-columns:1fr}.tour.wide .ph{width:100%}}
+.me-ph{margin:0;border-radius:24px;overflow:hidden;background:#d9dce0}
+.me-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.about .me{display:grid;grid-template-columns:minmax(150px,.42fr) 1fr;gap:clamp(18px,2.6vw,36px);align-items:center}
+.about .me .me-ph{aspect-ratio:4/5}
+@media(max-width:560px){.about .me{grid-template-columns:1fr}.about .me .me-ph{max-width:260px}}
+.band{margin:clamp(26px,3.4vw,44px) 0 clamp(18px,2vw,28px)}
+.band img{height:clamp(220px,30vw,440px);object-position:50% 62%}
+.band.r img{object-position:50% 22%}
+.founder .av{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
+.founder .who{display:flex;gap:14px;align-items:center}
+.contact .me-ph{position:absolute;right:var(--pad);top:clamp(90px,11vw,150px);width:clamp(180px,19vw,300px);aspect-ratio:4/5;background:#1E2227}
+.contact .me-ph img{object-position:50% 25%}
+@media(max-width:900px){.contact .me-ph{position:static;width:min(240px,60vw);margin-top:36px}}
 .desk .win{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:#14171B;box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
 .desk .bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px;color:#8f969f}
 .desk .bar i{width:9px;height:9px;border-radius:50%;background:#2c3137}
@@ -459,9 +475,9 @@ textarea:focus{border-color:var(--claro)}
   <div class="copy">
     <p class="kick"><span class="en">Full stack developer · AI for business · creative direction</span><span class="pt">Desenvolvedor full stack · IA para negócios · direção criativa</span></p>
     <h1>
-      <span class="ln"><span class="en">Your whole business.</span><span class="pt">Tudo da sua empresa.</span></span>
-      <span class="ln"><span class="en">One system.</span><span class="pt">Um sistema só.</span></span>
-      <span class="ln"><span class="fade"><span class="en">Built with you.</span><span class="pt">Feito com você.</span></span></span>
+      <span class="ln"><span class="en">I build what people use.</span><span class="pt">Eu construo o que as pessoas usam.</span></span>
+      <span class="ln"><span class="en">Code, data, design.</span><span class="pt">Código, dados, design.</span></span>
+      <span class="ln"><span class="fade"><span class="en">Start to finish.</span><span class="pt">Do começo ao fim.</span></span></span>
     </h1>
     <p class="lede"><span class="en">I'm a full stack developer. I build systems and landing pages, with two systems in production for real clients, Instituto Vivanti and MyFlat. Graduated in Systems Analysis and Development, now doing an MBA in AI for business at FAAP.</span><span class="pt">Sou desenvolvedor full stack. Crio sistemas e landing pages, com dois sistemas em produção para clientes reais, o Instituto Vivanti e o MyFlat. Formado em Análise e Desenvolvimento de Sistemas e cursando o MBA em IA aplicada a negócios na FAAP.</span></p>
     <div class="cta">
@@ -474,7 +490,7 @@ textarea:focus{border-color:var(--claro)}
     <div class="sq"><span id="cardSq">1</span></div>
     <div class="tx">
       <span class="no" id="cardNo">01</span>
-      <span class="w" id="cardW">ONE</span>
+      <span class="w" id="cardW">CODE</span>
       <span class="ctl"><span class="bar"><i id="cardBar"></i></span><button class="c" id="cPrev" aria-label="Previous">←</button><button class="c" id="cNext" aria-label="Next">→</button></span>
     </div>
   </div>
@@ -495,10 +511,11 @@ textarea:focus{border-color:var(--claro)}
       <span class="l2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg><b><span class="en">From João Pessoa, for anywhere</span><span class="pt">De João Pessoa para qualquer lugar</span></b></span>
     </div>
     <div class="reveal">
+      <div class="me"><figure class="me-ph"><img src="assets/fotos/flavio-6487.jpg" alt="Flávio Netto" loading="lazy" decoding="async"></figure>
       <p class="state" id="state">
         <span class="en">Full stack developer, graduated in Systems Analysis and Development, now doing an MBA in AI for business at FAAP. <span class="g">I build and run two systems in production for real clients, from the database to the AI.</span></span>
         <span class="pt">Desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas e cursando o MBA em IA aplicada a negócios na FAAP. <span class="g">Construo e mantenho dois sistemas em produção para clientes reais, do banco de dados à IA.</span></span>
-      </p>
+      </p></div>
       <div class="row">
         <div class="tags"><span class="tag">Full stack</span><span class="tag"><span class="en">Applied AI</span><span class="pt">IA aplicada</span></span><span class="tag"><span class="en">Databases</span><span class="pt">Banco de dados</span></span><span class="tag">Design</span><span class="tag"><span class="en">Creative direction</span><span class="pt">Direção criativa</span></span></div>
         <a href="#resume" class="pill line"><span class="en">See resume</span><span class="pt">Ver currículo</span> →</a>
@@ -508,22 +525,23 @@ textarea:focus{border-color:var(--claro)}
 </section>
 
 <div class="prow reveal" id="prow">
-  <div class="p1"><span class="flip" id="flip"><span>ONE</span><span>UM</span><span>UNIQUE</span><span>ÚNICO</span><span>ONE</span></span></div>
+  <div class="p1"><span class="flip" id="flip"><span>CODE</span><span>DATA</span><span>DESIGN</span><span>AI</span><span>CODE</span></span></div>
   <div class="p2"><span class="en">Idea</span><span class="pt">Ideia</span></div>
   <div class="p3"><span>→</span></div>
-  <div class="p4" id="p4"><span class="en">System</span><span class="pt">Sistema</span></div>
+  <div class="p4" id="p4"><span class="en">Live</span><span class="pt">No ar</span></div>
 </div>
 
 <section class="sec" id="concept" style="padding-top:0">
   <div class="center reveal">
     <span class="eyebrow dot"><span class="en">How I work</span><span class="pt">Como eu trabalho</span></span>
-    <h2 class="h2" style="margin-top:18px"><span class="en">Not one of many.<br><span class="g">One of one.</span></span><span class="pt">Não é mais um.<br><span class="g">É o único.</span></span></h2>
+    <h2 class="h2" style="margin-top:18px"><span class="en">An engineer's head.<br><span class="g">A director's eye.</span></span><span class="pt">Cabeça de engenheiro.<br><span class="g">Olho de diretor.</span></span></h2>
   </div>
+  <figure class="me-ph band reveal"><img src="assets/fotos/flavio-6481.jpg" alt="" loading="lazy" decoding="async"></figure>
   <div class="acc reveal" id="acc">
-    <div class="on"><span class="nn">01 · EN</span><span class="wd">ONE</span><p class="tx"><b><span class="en">One place</span><span class="pt">Um lugar só</span></b><span class="en">Schedule, customers, sales, stock and the team's chat. Everything the business runs on, in one system, on the phone in your pocket.</span><span class="pt">Agenda, clientes, vendas, estoque e a conversa da equipe. Tudo em que a empresa roda, num sistema só, no celular do seu bolso.</span></p></div>
-    <div><span class="nn">02 · PT</span><span class="wd">UM</span><p class="tx"><b><span class="en">One person, start to finish</span><span class="pt">Uma pessoa, do começo ao fim</span></b><span class="en">The one who listens to your problem is the one who designs and builds it: me. Nothing gets lost in between.</span><span class="pt">Quem escuta o seu problema é quem desenha e constrói: eu. Nada se perde no caminho.</span></p></div>
-    <div><span class="nn">03 · EN</span><span class="wd">UNIQUE</span><p class="tx"><b><span class="en">Made for you, not a template</span><span class="pt">Feito para você, não template</span></b><span class="en">Your words, your steps, your exceptions. The system bends to how your business works, not the other way around.</span><span class="pt">As suas palavras, os seus passos, as suas exceções. O sistema se adapta ao seu negócio, não o contrário.</span></p></div>
-    <div><span class="nn">04 · PT</span><span class="wd">ÚNICO</span><p class="tx"><b><span class="en">Your rules, written in the system</span><span class="pt">Suas regras, gravadas no sistema</span></b><span class="en">No double booking, no lost record, no skipped step. The rules live in the data, so they hold even on a bad day.</span><span class="pt">Sem horário duplicado, sem registro perdido, sem etapa pulada. As regras moram nos dados e valem até num dia ruim.</span></p></div>
+    <div class="on"><span class="nn">01</span><span class="wd">CODE</span><p class="tx"><b><span class="en">From the database to the screen</span><span class="pt">Do banco de dados à tela</span></b><span class="en">Full stack, start to finish. Two systems in production for real clients, built and maintained by me.</span><span class="pt">Full stack, do começo ao fim. Dois sistemas em produção para clientes reais, construídos e mantidos por mim.</span></p></div>
+    <div><span class="nn">02</span><span class="wd">DATA</span><p class="tx"><b><span class="en">Rules in the data, answers in the numbers</span><span class="pt">Regras nos dados, respostas nos números</span></b><span class="en">The rules live in the database, so they hold even on a bad day. The numbers show what to change next.</span><span class="pt">As regras moram no banco e valem até num dia ruim. Os números mostram o que mudar depois.</span></p></div>
+    <div><span class="nn">03</span><span class="wd">DESIGN</span><p class="tx"><b><span class="en">Made to be used</span><span class="pt">Feito para ser usado</span></b><span class="en">Screens designed for the people who use them every day, not for the portfolio.</span><span class="pt">Telas pensadas para quem usa todo dia, não para o portfólio.</span></p></div>
+    <div><span class="nn">04</span><span class="wd">AI</span><p class="tx"><b><span class="en">Where it saves time</span><span class="pt">Onde ela poupa tempo</span></b><span class="en">Answering messages, turning notes into tasks, finding the pattern. AI with a job, not as decoration.</span><span class="pt">Atender mensagens, transformar recado em tarefa, achar o padrão. IA com função, não de enfeite.</span></p></div>
   </div>
 </section>
 
@@ -631,6 +649,24 @@ textarea:focus{border-color:var(--claro)}
       </div>
       <div class="tour" data-tour="myflat" style="--ar:640/1079"></div>
     </article>
+
+    <article class="wk reveal" id="bloom">
+      <div>
+        <span class="seg">04 · <span class="en">Personal organization</span><span class="pt">Organização pessoal</span></span>
+        <h3>Bloom</h3>
+        <p class="lead"><span class="en">A planner for studies, health, home, work and goals. Everything in one place, at your own pace.</span><span class="pt">Um planner para estudos, saúde, casa, trabalho e metas. Tudo num lugar só, no seu ritmo.</span></p>
+        <ul>
+          <li><b>01</b><span class="en">The day at a glance: priorities, goals, hydration, mood and every area of life on one dashboard.</span><span class="pt">O dia num olhar: prioridades, metas, hidratação, humor e todas as áreas da vida num painel só.</span></li>
+          <li><b>02</b><span class="en">A study system with goals, review cycles, notebooks and syllabus reading with AI.</span><span class="pt">Um sistema de estudos com objetivos, ciclos de revisão, cadernos e leitura de edital com IA.</span></li>
+          <li><b>03</b><span class="en">Calendar, health and home together: medication, appointments, sleep, shopping list and chores.</span><span class="pt">Calendário, saúde e casa juntos: medicamentos, consultas, sono, lista de mercado e tarefas domésticas.</span></li>
+        </ul>
+        <div class="tags"><span>Planner</span><span><span class="en">Studies</span><span class="pt">Estudos</span></span><span><span class="en">Health</span><span class="pt">Saúde</span></span><span><span class="en">Habits</span><span class="pt">Hábitos</span></span></div>
+      </div>
+      <figure class="desk" style="grid-column:auto;align-self:center"><div class="win"><div class="bar"><i></i><i></i><i></i><span><span class="en">real screen · dashboard</span><span class="pt">tela real · painel</span></span></div><img src="assets/prints/bl-dash.jpg" alt="Bloom · dashboard" loading="lazy" decoding="async"></div>
+        <figcaption><small>PC</small><span><span class="en">My own project, designed and built by me. Live on the web and installable on the phone.</span><span class="pt">Projeto meu, desenhado e construído por mim. No ar na web e instalável no celular.</span></span></figcaption></figure>
+      <div class="tour wide" data-tour="bloom" style="--ar:1400/664"></div>
+    </article>
+
   </div>
 </section>
 
@@ -640,6 +676,7 @@ textarea:focus{border-color:var(--claro)}
     <span class="eyebrow dot"><span class="en">Resume</span><span class="pt">Currículo</span></span>
     <h2 class="h2" style="margin-top:18px"><span class="en">Code, data,<br>design <span class="g">and people.</span></span><span class="pt">Código, dados,<br>design <span class="g">e gente.</span></span></h2>
   </div>
+  <figure class="me-ph band r reveal"><img src="assets/fotos/flavio-6485.jpg" alt="" loading="lazy" decoding="async"></figure>
   <div class="cv">
     <div class="box reveal"><h3><span class="en">Experience</span><span class="pt">Experiência</span></h3>
       <div class="job"><span class="when"><span class="en">2026 – now</span><span class="pt">2026 – atual</span></span><div><h4><span class="en">Freelance full stack developer</span><span class="pt">Desenvolvedor full stack freelancer</span></h4><div class="org"><span class="en">Independent</span><span class="pt">Independente</span></div><p><span class="en">Systems and digital products for real clients, bringing together web development, user experience, automation and artificial intelligence.</span><span class="pt">Desenvolvimento de sistemas e soluções digitais para clientes reais, integrando desenvolvimento web, experiência do usuário, automação e inteligência artificial.</span></p><ul class="pts"><li><span class="en">Building and maintaining two systems in production: Instituto Vivanti and MyFlat.</span><span class="pt">Desenvolvimento e manutenção de dois sistemas em produção: Instituto Vivanti e MyFlat.</span></li><li><span class="en">Solutions for clinic management and short-term rental administration.</span><span class="pt">Criação de soluções para gestão de clínicas e administração de imóveis de temporada.</span></li><li><span class="en">Automation and AI integrations, including WhatsApp customer service for Vivanti.</span><span class="pt">Desenvolvimento de funcionalidades de automação e integração com inteligência artificial, incluindo atendimento via WhatsApp no projeto Vivanti.</span></li><li><span class="en">Feature planning, process design and interface development.</span><span class="pt">Planejamento de funcionalidades, estruturação de processos e desenvolvimento de interfaces.</span></li><li><span class="en">UX/UI design principles applied to improve product experience and usability.</span><span class="pt">Aplicação de princípios de UX/UI Design para melhorar a experiência e usabilidade dos produtos.</span></li><li><span class="en">Gathering client needs and turning business demands into technology solutions.</span><span class="pt">Levantamento de necessidades dos clientes e transformação de demandas de negócio em soluções tecnológicas.</span></li></ul></div></div>
@@ -668,7 +705,6 @@ textarea:focus{border-color:var(--claro)}
   <div class="center reveal">
     <span class="eyebrow dot"><span class="en">Work with me</span><span class="pt">Trabalhe comigo</span></span>
     <h2 class="h2" style="margin-top:18px"><span class="en">Two ways to build <span class="g">with me.</span></span><span class="pt">Duas formas de construir <span class="g">comigo.</span></span></h2>
-    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Through <b style="font-weight:500;color:var(--ink)">ONE System</b>, my studio.</span><span class="pt">Pelo <b style="font-weight:500;color:var(--ink)">ONE System</b>, o meu estúdio.</span></p>
   </div>
   <div class="svc">
     <article class="sv dark reveal">
@@ -727,8 +763,8 @@ textarea:focus{border-color:var(--claro)}
         <li><span class="nn">04</span><h4><span class="en">In your hand</span><span class="pt">Na sua mão</span></h4><p><span class="en">In production, on your phone. Then the next version.</span><span class="pt">Em produção, no seu celular. Depois, a próxima versão.</span></p></li>
       </ol>
       <div class="founder">
-        <div><div class="nm">Flávio Netto</div><div class="rl"><span class="en">Developer & creative director · ONE System</span><span class="pt">Desenvolvedor e diretor criativo · ONE System</span></div></div>
-        <div class="lk"><a class="pill line" href="https://linkedin.com/in/flavio-netto" target="_blank" rel="noopener">LinkedIn ↗</a><a class="pill line" href="https://github.com/ttflavio" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="who"><img class="av" src="assets/fotos/flavio-6482.jpg" alt="Flávio Netto" loading="lazy" decoding="async"><div><div class="nm">Flávio Netto</div><div class="rl"><span class="en">Full stack developer</span><span class="pt">Desenvolvedor full stack</span></div></div></div>
+        <div class="lk"><a class="pill line" href="https://wa.me/5583988791229" target="_blank" rel="noopener">WhatsApp ↗</a><a class="pill line" href="https://linkedin.com/in/flavio-netto" target="_blank" rel="noopener">LinkedIn ↗</a><a class="pill line" href="https://github.com/ttflavio" target="_blank" rel="noopener">GitHub ↗</a></div>
       </div>
     </div>
     <div class="reveal">
@@ -746,15 +782,17 @@ textarea:focus{border-color:var(--claro)}
 </main>
 
 <footer class="contact" id="contact">
+  <figure class="me-ph"><img src="assets/fotos/flavio-6484.jpg" alt="Flávio Netto" loading="lazy" decoding="async"></figure>
   <span class="eyebrow dot" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#c3c8ce"><span class="en">Contact</span><span class="pt">Contato</span></span>
   <h2 class="h2" style="margin-top:22px"><span class="en">An idea, a project or a team? <span class="g">Let's talk.</span></span><span class="pt">Uma ideia, um projeto ou uma vaga? <span class="g">Vamos conversar.</span></span></h2>
   <div class="cta">
-    <a class="pill white" href="mailto:ttflavio@icloud.com" id="mail">ttflavio@icloud.com <span class="arr">⧉</span></a>
+    <a class="pill white" href="https://wa.me/5583988791229" target="_blank" rel="noopener">WhatsApp <span class="arr">↗</span></a>
+    <a class="pill dim" href="mailto:ttflavio@icloud.com" id="mail">ttflavio@icloud.com <span class="arr">⧉</span></a>
     <a class="pill dim" href="https://linkedin.com/in/flavio-netto" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a class="pill dim" href="https://github.com/ttflavio" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
   <div class="giant name" aria-hidden="true">FLÁVIO NETTO</div>
-  <div class="foot"><span>Flávio Netto · <span class="en">Developer & creative technologist · João Pessoa, Brazil</span><span class="pt">Desenvolvedor e tecnólogo criativo · João Pessoa, Brasil</span></span><span>ONE System · One idea. One system. · 2026</span></div>
+  <div class="foot"><span>Flávio Netto · <span class="en">Developer & creative technologist · João Pessoa, Brazil</span><span class="pt">Desenvolvedor e tecnólogo criativo · João Pessoa, Brasil</span></span><span>Code · data · design · AI · 2026</span></div>
 </footer>
 
 <div class="pal-bg" id="palBg" role="dialog" aria-modal="true" aria-label="Menu"><div class="pal"><input id="palIn" autocomplete="off" spellcheck="false"><ul id="palList"></ul></div></div>
@@ -792,7 +830,7 @@ document.addEventListener('pointerover',e=>curEl.classList.toggle('big',!!e.targ
 
 /* ===== HERO: everything scattered → one system, in your hand ===== */
 const cv=$('#fx'), cx=cv.getContext('2d'), hero=$('#top');
-const words=[['ONE',['one place','um lugar só']],['UM',['one system','um sistema']],['UNIQUE',['made for you','feito para você']],['ÚNICO',['only yours','só seu']]];
+const words=[['CODE',['from database to screen','do banco à tela']],['DATA',['numbers that decide','números que decidem']],['DESIGN',['made to be used','feito para ser usado']],['AI',['where it saves time','onde poupa tempo']]];
 const tools=[['WhatsApp','12'],['Planilha','3'],['Agenda','8'],['Instagram','5'],['Financeiro','R$'],['Equipe','4']];
 let W=0,H=0,DPR=1,P=[],targets=[],wordIdx=0,gathered=false,phone=null;
 $('#chips').innerHTML=tools.map(([n,c])=>`<div class="chip"><i></i>${n}<em>${c}</em></div>`).join('');
@@ -896,7 +934,7 @@ addEventListener('scroll',()=>{ const r=$('#state').getBoundingClientRect(), p=M
   const q=$('#prow').getBoundingClientRect(), pp=Math.min(1,Math.max(0,(innerHeight-q.top)/(innerHeight*.6)));
   $('#p4').style.color=`rgba(11,13,16,${.15+pp*.85})`; },{passive:true});
 
-/* flip pill: ONE → UM → UNIQUE → ÚNICO */
+/* flip pill: CODE → DATA → DESIGN → AI */
 let fi=0; setInterval(()=>{ if(reduce) return; fi++; const sp=$$('#flip span'); sp.forEach(s=>{ s.style.transition=''; s.style.transform=`translateY(${-fi*100}%)`; });
   if(fi===4) setTimeout(()=>{ fi=0; sp.forEach(s=>{ s.style.transition='none'; s.style.transform='translateY(0)'; }); },800); },1700);
 
@@ -1014,6 +1052,12 @@ const TOURS={
   ['vv-brain','The Brain','Cérebro','Everything the clinic knows in one place. The team teaches it and reviews what it learned.','Tudo o que a clínica sabe num lugar só. A equipe ensina e revisa o que ele aprendeu.'],
   ['vv-insights','Insights','Inteligência','Patients, attendance, quotes and WhatsApp confirmations, read on the phone.','Pacientes, comparecimento, orçamentos e confirmações pelo WhatsApp, lidos no celular.'],
   ['vv-menu','The whole clinic','A clínica inteira','Schedule, patients, leads, campaigns, sales and stock. One menu.','Agenda, pacientes, leads, disparos, vendas e estoque. Um menu só.']],
+ bloom:[
+  ['bl-day','My day','Meu dia','The day, goals and each area of life with its own progress bar.','O dia, as metas e cada área da vida com a sua barra de progresso.'],
+  ['bl-plan','My planning','Meu planejamento','The week by area: load per day, what was left undone and the next seven days.','A semana por área: carga por dia, o que ficou para trás e os próximos sete dias.'],
+  ['bl-study','Studies','Estudos','Goals, topic tree, syllabus with AI, review cycle, notebooks and statistics.','Objetivos, árvore de conteúdos, edital com IA, ciclo de revisões, cadernos e estatísticas.'],
+  ['bl-cal','Calendar','Calendário','Studies, work, health, home and goals on one calendar, each in its colour.','Estudos, trabalho, saúde, casa e metas num calendário só, cada um na sua cor.'],
+  ['bl-health','Health','Saúde','Medication with reminders, appointments, sleep, hydration and mood.','Medicamentos com lembrete, consultas, sono, hidratação e humor.']],
  myflat:[
   ['mf-today','Today','Painel do dia','Occupied, free and blocked flats, check-ins, check-outs and open tasks, the moment you open it.','Flats ocupados, livres e bloqueados, entradas, saídas e pendências, assim que você abre.'],
   ['mf-calendar','Calendar','Calendário','Every flat, every channel in its own colour. The database refuses any overlapping dates.','Todos os flats, cada canal na sua cor. O banco recusa qualquer sobreposição de datas.'],
@@ -1047,15 +1091,15 @@ $$('.tour').forEach(el=>{
 const LPS=[['lp-mm-hero','Mariana Mota','Architecture · opening','Arquitetura · abertura'],['lp-mm-quiz','Mariana Mota','Palette quiz','Quiz de paleta'],['lp-mm-slider','Mariana Mota','Plan to room, drag to compare','Do estudo ao real, arraste para comparar'],
   ['lp-vv-open','Instituto Vivanti','Site · opening','Site · abertura'],['lp-vv-manifesto','Instituto Vivanti','Manifesto','Manifesto'],['lp-vv-about','Instituto Vivanti','The clinic','A clínica']];
 $('#strip').innerHTML=LPS.map(l=>`<figure><div class="ph"><img src="assets/prints/${l[0]}.jpg" alt="${esc(l[1])} · ${esc(l[2])}" loading="lazy" decoding="async"></div><figcaption><b>${l[1]}</b><span><span class="en">${l[2]}</span><span class="pt">${l[3]}</span></span></figcaption></figure>`).join('');
-const order=kind=>{ const sub=kind==='system'?t('A system with ONE','Um sistema com a ONE'):t('A landing page with ONE','Uma landing page com a ONE');
-  location.href='mailto:ttflavio@icloud.com?subject='+encodeURIComponent(sub); };
+const order=kind=>{ const msg=kind==='system'?t('Hi Flávio! I saw your portfolio and I want a system for my business.','Oi, Flávio! Vi o seu portfólio e quero um sistema para o meu negócio.'):t('Hi Flávio! I saw your portfolio and I want a landing page.','Oi, Flávio! Vi o seu portfólio e quero uma landing page.');
+  window.open('https://wa.me/5583988791229?text='+encodeURIComponent(msg),'_blank','noopener'); };
 $$('[data-order]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); order(a.dataset.order); }));
 
 /* ===== contact + palette ===== */
 async function copyMail(){ try{ await navigator.clipboard.writeText('ttflavio@icloud.com'); toast(t('Email copied','E-mail copiado')); }catch(e){ location.href='mailto:ttflavio@icloud.com'; } }
 $('#mail').addEventListener('click',e=>{ e.preventDefault(); copyMail(); });
 const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
-const cmds=()=>[[t('Home','Início'),go('top')],[t('About','Sobre'),go('about')],['ONE · UM · UNIQUE · ÚNICO',go('concept')],[t('Work','Trabalhos'),go('work')],
+const cmds=()=>[[t('Home','Início'),go('top')],[t('About','Sobre'),go('about')],[t('How I work','Como eu trabalho'),go('concept')],[t('Work','Trabalhos'),go('work')],
   ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
   [t('Copy email','Copiar e-mail'),copyMail],[t('Português','English'),()=>setLang(L()==='en'?'pt':'en')]];
 let sel=0, shown=[]; const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
