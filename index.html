@@ -349,6 +349,20 @@ textarea:focus{border-color:var(--claro)}
 @media(max-width:760px){.tour{grid-template-columns:1fr}.tour .ph{width:min(260px,72vw)}.tour li:not(.on) h5{font-size:15px}}
 
 /* ===== desktop frame ===== */
+.dv .q{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.dv .q button{border:1px solid rgba(255,255,255,.18);background:transparent;color:#aab0b8;border-radius:99px;padding:7px 12px;font:inherit;font-size:12px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.dv .q button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+.dv .q button.on{background:#fff;color:var(--ink);border-color:#fff}
+.dv .figs{display:grid}
+.dv figure{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .5s var(--ease),transform .6s var(--ease),visibility 0s .5s}
+.dv figure.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.dv .paper{background:#fff;border-radius:12px;aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:12px}
+.dv .paper img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.dv figcaption{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;margin-top:14px;font-size:14px;color:#c3c8ce}
+.dv figcaption b{font-weight:600;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;color:#fff;line-height:1}
+.dv .src{margin-top:14px;font-family:var(--mono);font-size:11px;color:#7d848d}
+.wk .gh{display:inline-flex;margin-top:18px}
+@media(max-width:560px){.dv figcaption{grid-template-columns:1fr;gap:6px}}
 .desk{grid-column:1/-1;margin:0}
 .tour.wide{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
 .tour.wide .ph{width:100%;border-width:6px;border-radius:18px}
@@ -549,7 +563,7 @@ textarea:focus{border-color:var(--claro)}
   <div class="center reveal">
     <span class="eyebrow dot"><span class="en">Portfolio</span><span class="pt">Portfólio</span></span>
     <h2 class="h2" style="margin-top:18px"><span class="en">Systems already running</span><span class="pt">Sistemas que já estão no ar</span></h2>
-    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Real screens, with private data blurred. The interactive demos use fictional data.</span><span class="pt">Telas reais, com os dados privados borrados. Os demos interativos usam dados fictícios.</span></p>
+    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Real screens, with private data blurred. The interactive demos use fictional data. At the end, a data analysis study.</span><span class="pt">Telas reais, com os dados privados borrados. Os demos interativos usam dados fictícios. No fim, um estudo de análise de dados.</span></p>
   </div>
 
   <div class="works">
@@ -665,6 +679,35 @@ textarea:focus{border-color:var(--claro)}
       <figure class="desk" style="grid-column:auto;align-self:center"><div class="win"><div class="bar"><i></i><i></i><i></i><span><span class="en">real screen · dashboard</span><span class="pt">tela real · painel</span></span></div><img src="assets/prints/bl-dash.jpg" alt="Bloom · dashboard" loading="lazy" decoding="async"></div>
         <figcaption><small>PC</small><span><span class="en">My own project, designed and built by me. Live on the web and installable on the phone.</span><span class="pt">Projeto meu, desenhado e construído por mim. No ar na web e instalável no celular.</span></span></figcaption></figure>
       <div class="tour wide" data-tour="bloom" style="--ar:1400/664"></div>
+    </article>
+
+    <article class="wk reveal" id="dados">
+      <div>
+        <span class="seg">05 · <span class="en">Data analysis</span><span class="pt">Análise de dados</span></span>
+        <h3><span class="en">HR data</span><span class="pt">Dados de RH</span></h3>
+        <p class="lead"><span class="en">A workshop week, end to end: clean a public HR dataset, find what it says, model a database and build the dashboard.</span><span class="pt">Uma semana de workshop, de ponta a ponta: limpar uma base pública de RH, descobrir o que ela diz, modelar um banco e montar o painel.</span></p>
+        <ul>
+          <li><b>01</b><span class="en">Cleaning in Python: empty rows out, columns that carry no information dropped.</span><span class="pt">Limpeza em Python: linhas vazias fora, colunas que não dizem nada removidas.</span></li>
+          <li><b>02</b><span class="en">Questions answered in charts: who leaves, by department, by satisfaction.</span><span class="pt">Perguntas respondidas em gráfico: quem sai, por setor, por satisfação.</span></li>
+          <li><b>03</b><span class="en">SQL: conceptual and logical model of a database for a clothing store, and the MySQL script.</span><span class="pt">SQL: modelo conceitual e lógico de um banco para uma loja de roupas, e o script em MySQL.</span></li>
+          <li><b>04</b><span class="en">ETL report and a Power BI dashboard.</span><span class="pt">Relatório de ETL e painel no Power BI.</span></li>
+        </ul>
+        <div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+        <div class="tech"><h6><span class="en">Under the hood</span><span class="pt">Por dentro</span></h6>
+          <p><span class="en">A study project, made in February 2025 during a one-week workshop. Notebooks, SQL and the dashboard file are open on GitHub.</span><span class="pt">Projeto de estudo, feito em fevereiro de 2025 numa semana de workshop. Notebooks, SQL e o arquivo do painel estão abertos no GitHub.</span></p>
+          <div class="st">Python · Pandas · Seaborn · Matplotlib · MySQL · ETL · Power BI</div></div>
+        <a class="btn gh" href="https://github.com/ttflavio/Workshop.Analise-de-dados" target="_blank" rel="noopener"><span class="en">See the code on GitHub ↗</span><span class="pt">Ver o código no GitHub ↗</span></a>
+      </div>
+      <div class="demo">
+        <div class="panel">
+          <div class="tb"><i></i><i></i><i></i><span class="t">dataset_RH.ipynb · <span class="en">pick a question</span><span class="pt">escolha uma pergunta</span></span></div>
+          <div class="pb dv" id="dv">
+            <div class="q"><button type="button" class="on" data-i="0"><span class="en">Who left</span><span class="pt">Quem saiu</span></button><button type="button" data-i="1"><span class="en">Leaving by gender</span><span class="pt">Saída por gênero</span></button><button type="button" data-i="2"><span class="en">By department</span><span class="pt">Por setor</span></button><button type="button" data-i="3"><span class="en">Ages</span><span class="pt">Idades</span></button><button type="button" data-i="4"><span class="en">Education</span><span class="pt">Escolaridade</span></button><button type="button" data-i="5"><span class="en">Raise × satisfaction</span><span class="pt">Aumento × satisfação</span></button></div>
+            <div class="figs"><figure class="on"><div class="paper"><img src="assets/data/atrito.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>16,1%</b><span><span class="en">of employees left the company. That is the question every other chart tries to explain.</span><span class="pt">dos funcionários deixaram a empresa. É a pergunta que os outros gráficos tentam explicar.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/saida-genero.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>~150 · ~85</b><span><span class="en">men and women who left. More men left in absolute numbers, but there are also more men in the company.</span><span class="pt">homens e mulheres que saíram. Saíram mais homens em número, mas também há mais homens na empresa.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/setor.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>~960</b><span><span class="en">people in Research & Development, more than twice Sales. HR has fewer than 100.</span><span class="pt">pessoas em Pesquisa e Desenvolvimento, mais que o dobro de Vendas. RH tem menos de 100.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/idades.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>30–40</b><span><span class="en">the age band where most of the team is. Few under 25 or over 55.</span><span class="pt">a faixa onde está a maior parte da equipe. Poucos abaixo de 25 ou acima de 55.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/escolaridade.png" alt="" loading="lazy" decoding="async"></div><figcaption><b><span class="en">Level 3</span><span class="pt">Nível 3</span></b><span><span class="en">is the most common education level, with almost 600 people.</span><span class="pt">é o nível de escolaridade mais comum, com quase 600 pessoas.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/aumento-satisfacao.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>14%</b><span><span class="en">median raise at every satisfaction level. In this data, a bigger raise did not come with a happier employee.</span><span class="pt">de aumento mediano em todos os níveis de satisfação. Nesses dados, aumento maior não veio junto com funcionário mais satisfeito.</span></span></figcaption></figure></div>
+            <p class="src"><span class="en">Real charts from the notebook, as they came out of Python.</span><span class="pt">Gráficos reais do notebook, do jeito que saíram do Python.</span></p>
+          </div>
+        </div>
+      </div>
     </article>
 
   </div>
@@ -1100,7 +1143,7 @@ async function copyMail(){ try{ await navigator.clipboard.writeText('ttflavio@ic
 $('#mail').addEventListener('click',e=>{ e.preventDefault(); copyMail(); });
 const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
 const cmds=()=>[[t('Home','Início'),go('top')],[t('About','Sobre'),go('about')],[t('How I work','Como eu trabalho'),go('concept')],[t('Work','Trabalhos'),go('work')],
-  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
+  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],['Bloom',go('bloom')],[t('Data analysis','Análise de dados'),go('dados')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
   [t('Copy email','Copiar e-mail'),copyMail],[t('Português','English'),()=>setLang(L()==='en'?'pt':'en')]];
 let sel=0, shown=[]; const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
 function drawPal(){ const q=norm($('#palIn').value); shown=cmds().filter(c=>norm(c[0]).includes(q)); sel=Math.min(sel,Math.max(0,shown.length-1));
@@ -1116,6 +1159,11 @@ addEventListener('keydown',e=>{ if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==
 
 let saved='en'; try{ saved=localStorage.getItem('one-lang')||((navigator.language||'').startsWith('pt')?'pt':'en'); }catch(e){}
 setLang(saved); clock();
+})();
+(()=>{const dv=document.getElementById('dv'); if(!dv) return;
+  const bs=[...dv.querySelectorAll('.q button')], fs=[...dv.querySelectorAll('figure')];
+  bs.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;
+    bs.forEach((x,j)=>x.classList.toggle('on',j===i)); fs.forEach((f,j)=>f.classList.toggle('on',j===i));}));
 })();
 </script>
 </body>
