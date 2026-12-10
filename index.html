@@ -363,6 +363,41 @@ textarea:focus{border-color:var(--claro)}
 .dv .src{margin-top:14px;font-family:var(--mono);font-size:11px;color:#7d848d}
 .wk .gh{display:inline-flex;margin-top:18px}
 @media(max-width:560px){.dv figcaption{grid-template-columns:1fr;gap:6px}}
+/* ===== 05 · search vs shelf ===== */
+.svs .gap{display:grid;gap:7px;font-size:12.5px}
+.svs .gap .hd,.svs .gap .r{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.6fr) 54px;gap:12px;align-items:center}
+.svs .gap .hd{font-family:var(--mono);font-size:10.5px;color:#7d848d;text-transform:uppercase;letter-spacing:.05em;padding-bottom:4px;border-bottom:1px solid rgba(255,255,255,.08)}
+.svs .gap .r span:first-child{color:#c3c8ce;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.svs .gap .r.hot span:first-child{color:#fff;font-weight:600}
+.svs .bar{position:relative;height:14px}
+.svs .bar::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:rgba(255,255,255,.18)}
+.svs .bar i{position:absolute;top:2px;height:10px;border-radius:3px;background:#5d646d}
+.svs .bar i.up{left:50%;background:var(--grey-2)}
+.svs .bar i.dn{right:50%}
+.svs .r.hot .bar i.up{background:var(--gelo)}
+.svs .bar em{position:absolute;right:0;top:-1px;font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--ink);background:var(--gelo);border-radius:4px;padding:0 5px}
+.svs .gap .r b{font-family:var(--mono);font-weight:400;font-size:11.5px;text-align:right;color:#aab0b8}
+.svs .gap .r.hot b{color:var(--gelo)}
+.svs .layers{display:grid;gap:8px}
+.svs .layers div{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:baseline;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:11px 14px;font-size:13px;color:#c3c8ce}
+.svs .layers code{font-family:var(--mono);font-size:12px;color:var(--claro)}
+.svs .layers small{font-family:var(--mono);font-size:11px;color:#7d848d;white-space:nowrap}
+.svs pre{font-family:var(--mono);font-size:11.5px;line-height:1.65;color:#c3c8ce;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:14px 16px;overflow:auto;white-space:pre;max-height:330px}
+.svs pre .k{color:var(--claro)} .svs pre .c{color:#6c737c} .svs pre .ok{color:var(--gelo)}
+.svs .star{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-family:var(--mono);font-size:11.5px}
+.svs .star div{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 12px;color:#aab0b8;line-height:1.55}
+.svs .star div b{display:block;font-weight:600;color:#fff;margin-bottom:3px;font-size:12px}
+.svs .star .f{background:rgba(128,170,211,.12);border-color:rgba(128,170,211,.45)}
+.svs .star .f b{color:var(--gelo)}
+.svs .snaps .hd,.svs .snaps .r{grid-template-columns:minmax(0,.8fr) minmax(0,1.8fr) 44px}
+.svs .snaps .r{padding:9px 0;border-top:1px solid rgba(255,255,255,.06)}
+.svs .snaps .nums{display:grid;grid-template-columns:repeat(3,1fr);font-family:var(--mono);font-size:13px;color:#c3c8ce}
+.svs .snaps .r.hot .nums{color:var(--gelo)}
+.svs .snaps .nums i{font-style:normal}
+.svs .snaps .hd .nums{font-size:10.5px;color:#7d848d}
+.svs .viz-snap{min-height:230px}
+@media(max-width:560px){.svs .star{grid-template-columns:1fr 1fr}.svs .layers div{grid-template-columns:1fr}}
+
 .desk{grid-column:1/-1;margin:0}
 .tour.wide{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
 .tour.wide .ph{width:100%;border-width:6px;border-radius:18px}
@@ -563,7 +598,7 @@ textarea:focus{border-color:var(--claro)}
   <div class="center reveal">
     <span class="eyebrow dot"><span class="en">Portfolio</span><span class="pt">Portfólio</span></span>
     <h2 class="h2" style="margin-top:18px"><span class="en">Systems already running</span><span class="pt">Sistemas que já estão no ar</span></h2>
-    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Real screens, with private data blurred. The interactive demos use fictional data. At the end, a data analysis study.</span><span class="pt">Telas reais, com os dados privados borrados. Os demos interativos usam dados fictícios. No fim, um estudo de análise de dados.</span></p>
+    <p style="color:var(--grey);margin-top:14px;font-size:14px"><span class="en">Real screens, with private data blurred. The interactive demos use fictional data. At the end, a data engineering project.</span><span class="pt">Telas reais, com os dados privados borrados. Os demos interativos usam dados fictícios. No fim, um projeto de engenharia de dados.</span></p>
   </div>
 
   <div class="works">
@@ -681,30 +716,67 @@ textarea:focus{border-color:var(--claro)}
       <div class="tour wide" data-tour="bloom" style="--ar:1400/664"></div>
     </article>
 
-    <article class="wk reveal" id="dados">
+    <article class="wk reveal" id="search-vs-shelf">
       <div>
-        <span class="seg">05 · <span class="en">Data analysis</span><span class="pt">Análise de dados</span></span>
-        <h3><span class="en">HR data</span><span class="pt">Dados de RH</span></h3>
-        <p class="lead"><span class="en">A workshop week, end to end: clean a public HR dataset, find what it says, model a database and build the dashboard.</span><span class="pt">Uma semana de workshop, de ponta a ponta: limpar uma base pública de RH, descobrir o que ela diz, modelar um banco e montar o painel.</span></p>
+        <span class="seg">05 · <span class="en">Data engineering</span><span class="pt">Engenharia de dados</span></span>
+        <h3>Search vs. Shelf</h3>
+        <p class="lead"><span class="en">What women search for vs. what fast fashion puts on the rack. A pipeline that crosses 105 weeks of Google searches with 1,606 products from four Brazilian retailers.</span><span class="pt">O que as mulheres buscam × o que o fast fashion põe na arara. Um pipeline que cruza 105 semanas de busca no Google com 1.606 peças de quatro varejistas brasileiros.</span></p>
         <ul>
-          <li><b>01</b><span class="en">Cleaning in Python: empty rows out, columns that carry no information dropped.</span><span class="pt">Limpeza em Python: linhas vazias fora, colunas que não dizem nada removidas.</span></li>
-          <li><b>02</b><span class="en">Questions answered in charts: who leaves, by department, by satisfaction.</span><span class="pt">Perguntas respondidas em gráfico: quem sai, por setor, por satisfação.</span></li>
-          <li><b>03</b><span class="en">SQL: conceptual and logical model of a database for a clothing store, and the MySQL script.</span><span class="pt">SQL: modelo conceitual e lógico de um banco para uma loja de roupas, e o script em MySQL.</span></li>
-          <li><b>04</b><span class="en">ETL report and a Power BI dashboard.</span><span class="pt">Relatório de ETL e painel no Power BI.</span></li>
+          <li><b>01</b><span class="en">Barrel jeans searches grew 384% in a year. Four barrel jeans on the shelf.</span><span class="pt">A busca por barrel jeans cresceu 384% em um ano. Quatro barrel jeans na arara.</span></li>
+          <li><b>02</b><span class="en">ETL in layers in SQL Server: raw, staging, a star schema with price history (SCD type 2) and analytical views.</span><span class="pt">ETL em camadas no SQL Server: raw, staging, modelo estrela com histórico de preço (SCD tipo 2) e views analíticas.</span></li>
+          <li><b>03</b><span class="en">The same 1,606 products revisited two days later: Renner changed 115 of 400 prices, and 78% of what Hering lists was sold out.</span><span class="pt">As mesmas 1.606 peças revisitadas dois dias depois: a Renner mudou 115 de 400 preços, e 78% do que a Hering lista estava esgotado.</span></li>
+          <li><b>04</b><span class="en">Re-runnable loads, 13 quality checks per run, and the whole pipeline tested on every push against a real SQL Server.</span><span class="pt">Cargas que podem rodar de novo, 13 checagens de qualidade por execução e o pipeline inteiro testado a cada push num SQL Server de verdade.</span></li>
         </ul>
-        <div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+        <div class="tags"><span>Python</span><span>SQL Server</span><span><span class="en">Dimensional model</span><span class="pt">Modelagem dimensional</span></span><span>Power BI</span></div>
         <div class="tech"><h6><span class="en">Under the hood</span><span class="pt">Por dentro</span></h6>
-          <p><span class="en">A study project, made in February 2025 during a one-week workshop. Notebooks, SQL and the dashboard file are open on GitHub.</span><span class="pt">Projeto de estudo, feito em fevereiro de 2025 numa semana de workshop. Notebooks, SQL e o arquivo do painel estão abertos no GitHub.</span></p>
-          <div class="st">Python · Pandas · Seaborn · Matplotlib · MySQL · ETL · Power BI</div></div>
-        <a class="btn gh" href="https://github.com/ttflavio/Workshop.Analise-de-dados" target="_blank" rel="noopener"><span class="en">See the code on GitHub ↗</span><span class="pt">Ver o código no GitHub ↗</span></a>
+          <p><span class="en">Public catalogue pages only, robots.txt respected, one request every two seconds. Shein blocks product pages, so it enters by product name only, and that is flagged in the data.</span><span class="pt">Só páginas públicas de catálogo, robots.txt respeitado, uma requisição a cada dois segundos. A Shein bloqueia as páginas de produto, então entra só pelo nome da peça, e isso fica marcado nos dados.</span></p>
+          <p><span class="en">The matching rules live in the database, not in the code. Changing a rule is a reviewed data change the next run picks up.</span><span class="pt">As regras de cruzamento moram no banco, não no código. Mudar uma regra é uma mudança de dado revisada, que a próxima carga aplica.</span></p>
+          <div class="st">Python · pandas · pyodbc · SQL Server · T-SQL · Star schema · SCD2 · pytest · GitHub Actions · Power BI</div></div>
+        <a class="btn gh" href="https://github.com/ttflavio/search-vs-shelf" target="_blank" rel="noopener"><span class="en">See the code on GitHub ↗</span><span class="pt">Ver o código no GitHub ↗</span></a>
       </div>
       <div class="demo">
         <div class="panel">
-          <div class="tb"><i></i><i></i><i></i><span class="t">dataset_RH.ipynb · <span class="en">pick a question</span><span class="pt">escolha uma pergunta</span></span></div>
-          <div class="pb dv" id="dv">
-            <div class="q"><button type="button" class="on" data-i="0"><span class="en">Who left</span><span class="pt">Quem saiu</span></button><button type="button" data-i="1"><span class="en">Leaving by gender</span><span class="pt">Saída por gênero</span></button><button type="button" data-i="2"><span class="en">By department</span><span class="pt">Por setor</span></button><button type="button" data-i="3"><span class="en">Ages</span><span class="pt">Idades</span></button><button type="button" data-i="4"><span class="en">Education</span><span class="pt">Escolaridade</span></button><button type="button" data-i="5"><span class="en">Raise × satisfaction</span><span class="pt">Aumento × satisfação</span></button></div>
-            <div class="figs"><figure class="on"><div class="paper"><img src="assets/data/atrito.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>16,1%</b><span><span class="en">of employees left the company. That is the question every other chart tries to explain.</span><span class="pt">dos funcionários deixaram a empresa. É a pergunta que os outros gráficos tentam explicar.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/saida-genero.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>~150 · ~85</b><span><span class="en">men and women who left. More men left in absolute numbers, but there are also more men in the company.</span><span class="pt">homens e mulheres que saíram. Saíram mais homens em número, mas também há mais homens na empresa.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/setor.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>~960</b><span><span class="en">people in Research & Development, more than twice Sales. HR has fewer than 100.</span><span class="pt">pessoas em Pesquisa e Desenvolvimento, mais que o dobro de Vendas. RH tem menos de 100.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/idades.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>30–40</b><span><span class="en">the age band where most of the team is. Few under 25 or over 55.</span><span class="pt">a faixa onde está a maior parte da equipe. Poucos abaixo de 25 ou acima de 55.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/escolaridade.png" alt="" loading="lazy" decoding="async"></div><figcaption><b><span class="en">Level 3</span><span class="pt">Nível 3</span></b><span><span class="en">is the most common education level, with almost 600 people.</span><span class="pt">é o nível de escolaridade mais comum, com quase 600 pessoas.</span></span></figcaption></figure><figure><div class="paper"><img src="assets/data/aumento-satisfacao.png" alt="" loading="lazy" decoding="async"></div><figcaption><b>14%</b><span><span class="en">median raise at every satisfaction level. In this data, a bigger raise did not come with a happier employee.</span><span class="pt">de aumento mediano em todos os níveis de satisfação. Nesses dados, aumento maior não veio junto com funcionário mais satisfeito.</span></span></figcaption></figure></div>
-            <p class="src"><span class="en">Real charts from the notebook, as they came out of Python.</span><span class="pt">Gráficos reais do notebook, do jeito que saíram do Python.</span></p>
+          <div class="tb"><i></i><i></i><i></i><span class="t">SearchVsShelf · SQL Server · <span class="en">pick a view</span><span class="pt">escolha uma visão</span></span></div>
+          <div class="pb dv svs">
+            <div class="q"><button type="button" class="on" data-i="0"><span class="en">The gap</span><span class="pt">O gap</span></button><button type="button" data-i="1"><span class="en">8 → 10 Dec</span><span class="pt">8 → 10 dez</span></button><button type="button" data-i="2">Pipeline</button><button type="button" data-i="3"><span class="en">Star schema</span><span class="pt">Modelo estrela</span></button><button type="button" data-i="4">SQL</button></div>
+            <div class="figs">
+              <figure class="on"><div class="gap"><div class="hd"><span><span class="en">search term</span><span class="pt">termo buscado</span></span><span><span class="en">search, last 6 months vs a year before</span><span class="pt">busca, 6 meses × ano anterior</span></span><span><span class="en">shelf</span><span class="pt">arara</span></span></div><div class="r hot"><span>barrel jeans</span><span class="bar" title="+384%"><i class="up" style="width:50.0%"></i><em>+384%</em></span><b>0,3%</b></div><div class="r hot"><span>saia de cetim</span><span class="bar" title="+21%"><i class="up" style="width:42.0%"></i></span><b>0,5%</b></div><div class="r"><span>vestido de renda</span><span class="bar" title="+20%"><i class="up" style="width:40.0%"></i></span><b>1,0%</b></div><div class="r"><span>marrom chocolate</span><span class="bar" title="+14%"><i class="up" style="width:28.0%"></i></span><b>10,2%</b></div><div class="r hot"><span>animal print</span><span class="bar" title="+13%"><i class="up" style="width:26.0%"></i></span><b>0,5%</b></div><div class="r"><span>blusa de tricô</span><span class="bar" title="+12%"><i class="up" style="width:24.0%"></i></span><b>4,6%</b></div><div class="r"><span>vermelho cereja</span><span class="bar" title="+6%"><i class="up" style="width:12.0%"></i></span><b>6,3%</b></div><div class="r hot"><span>calça de linho</span><span class="bar" title="+2%"><i class="up" style="width:4.0%"></i></span><b>0,8%</b></div><div class="r"><span>jaqueta de couro</span><span class="bar" title="−3%"><i class="dn" style="width:6.0%"></i></span><b>0,3%</b></div><div class="r"><span>vestido de crochê</span><span class="bar" title="−3%"><i class="dn" style="width:6.0%"></i></span><b>0,1%</b></div><div class="r"><span>bermuda de alfaiataria</span><span class="bar" title="−4%"><i class="dn" style="width:8.0%"></i></span><b>1,8%</b></div><div class="r"><span>calça pantalona</span><span class="bar" title="−13%"><i class="dn" style="width:26.0%"></i></span><b>3,6%</b></div><div class="r"><span>vestido de linho</span><span class="bar" title="−19%"><i class="dn" style="width:38.0%"></i></span><b>1,6%</b></div></div><figcaption><b>+384%</b><span><span class="en">search for barrel jeans, with 0.3% of the shelf. Highlighted: search rising, shelf below the median.</span><span class="pt">de busca por barrel jeans, com 0,3% da arara. Em destaque: busca subindo e arara abaixo da mediana.</span></span></figcaption></figure>
+<figure><div class="viz-snap"><div class="gap snaps"><div class="hd"><span><span class="en">retailer</span><span class="pt">loja</span></span><span class="nums"><i><span class="en">left the site</span><span class="pt">saiu do site</span></i><i><span class="en">sold out</span><span class="pt">esgotado</span></i><i><span class="en">price changed</span><span class="pt">preço mudou</span></i></span><span><span class="en">of</span><span class="pt">de</span></span></div><div class="r hot"><span>Renner</span><span class="nums"><i>22</i><i>5</i><i>115</i></span><b>400</b></div><div class="r hot"><span>Hering</span><span class="nums"><i>14</i><i>311</i><i>2</i></span><b>400</b></div><div class="r"><span>C&amp;A</span><span class="nums"><i>5</i><i>1</i><i>0</i></span><b>406</b></div><div class="r"><span>Shein</span><span class="nums"><i>0</i><i>—</i><i>—</i></span><b>400</b></div></div><div class="leg" style="margin-top:12px;font-family:var(--mono);font-size:11px;color:#7d848d"><span class="en">Shein enters by name only: no price, no stock.</span><span class="pt">A Shein entra só pelo nome: sem preço nem estoque.</span></div></div><figcaption><b>115</b><span><span class="en">Renner prices changed in two days, 29% of the products tracked. Hering's catalogue lists far more than it sells: the second collection caught it, so sold-out products no longer count as shelf.</span><span class="pt">preços da Renner mudaram em dois dias, 29% das peças acompanhadas. A Hering lista muito mais do que vende: a segunda coleta mostrou isso, e peça esgotada deixou de contar como arara.</span></span></figcaption></figure>
+              <figure><div class="layers">
+                <div><code>raw</code><span><span class="en">CSV as collected, text only, tagged by run</span><span class="pt">CSV como veio, só texto, marcado por carga</span></span><small>3,665</small></div>
+                <div><code>stg</code><span><span class="en">typed, cleaned, one row per product</span><span class="pt">tipado, limpo, uma linha por produto</span></span><small>1,565</small></div>
+                <div><code>ref</code><span><span class="en">keyword rules for 14 terms and 9 garments</span><span class="pt">regras de palavras-chave: 14 termos e 9 peças</span></span><small>32</small></div>
+                <div><code>dw</code><span><span class="en">star schema, loaded with MERGE and SCD2</span><span class="pt">modelo estrela, carregado com MERGE e SCD2</span></span><small>2 snapshots</small></div>
+                <div><code>mart</code><span><span class="en">views for Power BI: momentum, share of shelf, gap</span><span class="pt">views para o Power BI: momentum, presença na arara, gap</span></span><small>6 views</small></div>
+                <div><code>ops</code><span><span class="en">run log, step timings, quality results</span><span class="pt">log de execução, tempo por etapa, qualidade</span></span><small>13 checks</small></div>
+              </div><figcaption><b>~2 s</b><span><span class="en">for a full run on a laptop, from CSV to dashboard views. Run it twice and nothing duplicates.</span><span class="pt">para uma carga completa num notebook, do CSV às views do painel. Rodando duas vezes, nada duplica.</span></span></figcaption></figure>
+              <figure><div class="star">
+                <div><b>dim_date</b>date_key<br>week_start<br>iso_week</div>
+                <div class="f"><b>fact_search_weekly</b><span class="en">term × week</span><span class="pt">termo × semana</span><br>interest 0–100</div>
+                <div><b>dim_term</b>term<br>group<br>shelf_matchable</div>
+                <div><b>dim_brand</b>brand<br>data_source<br>has_price</div>
+                <div class="f"><b>fact_shelf_snapshot</b><span class="en">product × collection day</span><span class="pt">produto × dia de coleta</span><br>price · discount</div>
+                <div class="f"><b>fact_product_term</b><span class="en">factless: product carries term</span><span class="pt">sem medida: a peça tem o termo</span></div>
+                <div style="grid-column:1/-1"><b>dim_product · SCD 2</b><span class="en">a new version when name, price, colour or garment change: valid_from · valid_to · is_current</span><span class="pt">uma versão nova quando nome, preço, cor ou peça mudam: valid_from · valid_to · is_current</span></div>
+              </div><figcaption><b>2 + 1</b><span><span class="en">facts sharing date and term, so search and shelf meet on the same keys.</span><span class="pt">fatos que compartilham data e termo, então busca e arara se cruzam pelas mesmas chaves.</span></span></figcaption></figure>
+              <figure><pre><span class="c">-- mart.v_gap (excerpt)</span>
+<span class="k">WITH</span> shelf <span class="k">AS</span> (
+  <span class="k">SELECT</span> term_key, <span class="k">AVG</span>(share_pct) <span class="k">AS</span> avg_share_pct
+  <span class="k">FROM</span> mart.v_share_of_shelf <span class="k">GROUP BY</span> term_key
+), joined <span class="k">AS</span> (
+  <span class="k">SELECT</span> m.term, m.change_pct, s.avg_share_pct,
+         <span class="k">PERCENTILE_CONT</span>(0.5) <span class="k">WITHIN GROUP</span> (<span class="k">ORDER BY</span> s.avg_share_pct)
+           <span class="k">OVER</span> () <span class="k">AS</span> median_share
+  <span class="k">FROM</span> mart.v_search_momentum m
+  <span class="k">JOIN</span> shelf s <span class="k">ON</span> s.term_key = m.term_key
+  <span class="k">WHERE</span> m.low_volume = 0
+)
+<span class="k">SELECT</span> term, change_pct, avg_share_pct,
+  <span class="k">CASE WHEN</span> change_pct &gt;= 0 <span class="k">AND</span> avg_share_pct &lt; median_share
+       <span class="k">THEN</span> <span class="ok">'Rising search, thin shelf'</span> ... <span class="k">END AS</span> quadrant
+<span class="k">FROM</span> joined;</pre><figcaption><b>T-SQL</b><span><span class="en">window functions, CTEs, MERGE and stored procedures. Python only does what SQL Server can't: regex.</span><span class="pt">window functions, CTEs, MERGE e stored procedures. O Python só faz o que o SQL Server não faz: regex.</span></span></figcaption></figure>
+            </div>
+            <p class="src"><span class="en">Real numbers from the database. Search: Google Trends, Brazil. Shelf: the same products, collected on 8 and 10 Dec 2026.</span><span class="pt">Números reais do banco. Busca: Google Trends, Brasil. Arara: as mesmas peças, coletadas em 08 e 10/12/2026.</span></p>
           </div>
         </div>
       </div>
@@ -1143,7 +1215,7 @@ async function copyMail(){ try{ await navigator.clipboard.writeText('ttflavio@ic
 $('#mail').addEventListener('click',e=>{ e.preventDefault(); copyMail(); });
 const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
 const cmds=()=>[[t('Home','Início'),go('top')],[t('About','Sobre'),go('about')],[t('How I work','Como eu trabalho'),go('concept')],[t('Work','Trabalhos'),go('work')],
-  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],['Bloom',go('bloom')],[t('Data analysis','Análise de dados'),go('dados')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
+  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],['Bloom',go('bloom')],['Search vs. Shelf',go('search-vs-shelf')],[t('Resume','Currículo'),go('resume')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
   [t('Copy email','Copiar e-mail'),copyMail],[t('Português','English'),()=>setLang(L()==='en'?'pt':'en')]];
 let sel=0, shown=[]; const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
 function drawPal(){ const q=norm($('#palIn').value); shown=cmds().filter(c=>norm(c[0]).includes(q)); sel=Math.min(sel,Math.max(0,shown.length-1));
@@ -1160,11 +1232,11 @@ addEventListener('keydown',e=>{ if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==
 let saved='en'; try{ saved=localStorage.getItem('one-lang')||((navigator.language||'').startsWith('pt')?'pt':'en'); }catch(e){}
 setLang(saved); clock();
 })();
-(()=>{const dv=document.getElementById('dv'); if(!dv) return;
-  const bs=[...dv.querySelectorAll('.q button')], fs=[...dv.querySelectorAll('figure')];
+document.querySelectorAll('.dv').forEach(dv=>{
+  const bs=[...dv.querySelectorAll('.q button')], fs=[...dv.querySelectorAll('.figs > figure')];
   bs.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;
     bs.forEach((x,j)=>x.classList.toggle('on',j===i)); fs.forEach((f,j)=>f.classList.toggle('on',j===i));}));
-})();
+});
 </script>
 </body>
 </html>
